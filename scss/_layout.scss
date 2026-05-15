@@ -1,56 +1,73 @@
 body {
     font-family: $fuente;
     margin: 0;
-    background-color: $color-primario;
+    background: linear-gradient(#272838, #000);
+    height: 110vh;
+    box-sizing: border-box;
 }
 
 .header {
     @include flex-center;
-    background-color: $color-secundario;
-    color: $color-beige;
-    padding: 20px;
+    background-color: $color-oscuro ;
+    color: $color-primario;
+    padding: 10px;
 }
 
-.footer {
+.hero {
     @include flex-center;
-    background-color: $color-secundario;
-    color: $color-beige;
-    padding: 8px;
+    height: 150px;
+    background-color: $color-primario;
+    color: $color-oscuro;
+    font-size: 24px;
 }
 
 .contenedor {
     padding: 20px;
+
+    h2 {
+        color: $color-blanco;
+    }
+
 }
 
-.grid-eventos {
+.grid-planes {
     display: grid;
-    grid-template-columns: repeat();
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 
-    @include responsive(2048px) {
-        grid-template-columns: repeat(4, 1fr);
+    @include responsive(788px) {
+        grid-template-columns: 1fr;
     }
+}
 
-    @include responsive(1024px) {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.grid-entrenadores {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 15px;
 
-    @include responsive(600px) {
+    @include responsive(768px) {
         grid-template-columns: 1fr;
     }
 }
 
 .card {
-    background-color: $color-terciario;
-    padding: 15px;
-    border-radius: 10px;
+    background-color: $color-primario;
+    padding: 20px;
     text-align: center;
 
     h3 {
-        color: $color-beige;
+        color: $color-oscuro;
     }
 
     button {
         @include boton;
     }
+}
+
+.footer {
+    @include flex-center();
+    background-color: $color-oscuro ;
+    color: $color-primario;
+    padding: 10px;
 }

@@ -1,72 +1,88 @@
 body {
-  font-family: Arial;
+  font-family: arial;
   margin: 0;
-  background-color: #001D4A;
+  background: linear-gradient(#272838, #000);
+  height: 110vh;
+  box-sizing: border-box;
 }
 
 .header {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #ECA400;
-  color: #EAF8BF;
+  background-color: #272838;
+  color: #5D536B;
+  padding: 10px;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  background-color: #5D536B;
+  color: #272838;
+  font-size: 24px;
+}
+
+.contenedor {
   padding: 20px;
+}
+.contenedor h2 {
+  color: #fff;
+}
+
+.grid-planes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 788px) {
+  .grid-planes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-entrenadores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 15px;
+}
+@media (max-width: 768px) {
+  .grid-entrenadores {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: #5D536B;
+  padding: 20px;
+  text-align: center;
+}
+.card h3 {
+  color: #272838;
+}
+.card button {
+  background-color: #989FCE;
+  color: #5D536B;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.card button:hover {
+  background-color: #5D536B;
 }
 
 .footer {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #ECA400;
-  color: #EAF8BF;
-  padding: 8px;
-}
-
-.contenedor {
-  padding: 20px;
-}
-
-.grid-eventos {
-  display: grid;
-  grid-template-columns: repeat();
-  gap: 20px;
-}
-@media (max-width: 2048px) {
-  .grid-eventos {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
-@media (max-width: 1024px) {
-  .grid-eventos {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-@media (max-width: 600px) {
-  .grid-eventos {
-    grid-template-columns: 1fr;
-  }
-}
-
-.card {
-  background-color: #006992;
-  padding: 15px;
-  border-radius: 10px;
-  text-align: center;
-}
-.card h3 {
-  color: #EAF8BF;
-}
-.card button {
-  background-color: #ECA400;
-  color: #006992;
-  border: none;
+  background-color: #272838;
+  color: #5D536B;
   padding: 10px;
-  cursor: pointer;
-  border-radius: 5px;
-  font-weight: bold;
-}
-.card button:hover {
-  background-color: #EAF8BF;
 }
 
 /*# sourceMappingURL=styles.css.map */
